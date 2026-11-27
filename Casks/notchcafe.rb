@@ -1,6 +1,6 @@
 cask "notchcafe" do
-  version "1.4.27"
-  sha256 "2e61e05db984c0b96ea91379e9edda3ac64cb2b7e77a499643a6ed870ee177b2"
+  version "1.4.32"
+  sha256 "4d0ee31bafe1b355945cc9dcb017d3961bda25e134dc8b48ed379f4c4d2214fc"
 
   url "https://github.com/ngzhenghui94/notchcafe-releases/releases/download/v#{version}/NotchCafe.dmg"
   name "NotchCafe"

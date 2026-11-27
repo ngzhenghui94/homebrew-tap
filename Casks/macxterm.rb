@@ -1,6 +1,6 @@
 cask "macxterm" do
-  version "1.40.25"
-  sha256 "574eec948d0131a9a5772bfd3a9b5a4f945c20655518bceee6baf1072a4f26f5"
+  version "1.40.94"
+  sha256 "201a5a922056a66d91e3dbbe6e279fabffc6c68391ce2e264c51c46069860540"
 
   url "https://github.com/ngzhenghui94/macXterm-releases/releases/download/v#{version}/macXterm-v#{version}.dmg"
   name "macXterm"
