@@ -1,11 +1,11 @@
 cask "macxterm" do
-  version "1.40.94"
-  sha256 "201a5a922056a66d91e3dbbe6e279fabffc6c68391ce2e264c51c46069860540"
+  version "1.40.95"
+  sha256 "21177cbb8c7de54efcb812ffb744387031eae86aeb3bb95580056bd089836e6b"
 
   url "https://github.com/ngzhenghui94/macXterm-releases/releases/download/v#{version}/macXterm-v#{version}.dmg"
   name "macXterm"
   desc "Native terminal with SSH and remote session management"
-  homepage "https://github.com/ngzhenghui94/macXterm-releases"
+  homepage "https://macxterm.com/"
 
   auto_updates true
   depends_on macos: :sequoia
