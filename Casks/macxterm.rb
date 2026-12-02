@@ -7,6 +7,11 @@ cask "macxterm" do
   desc "Native terminal with SSH and remote session management"
   homepage "https://macxterm.com/"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   auto_updates true
   depends_on macos: :sequoia
 
